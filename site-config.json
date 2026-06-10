@@ -1,0 +1,19 @@
+{
+  "brand": "炳森园居",
+  "slogan": "一座庭院，一种生活",
+  "description": "炳森园居是园林大师的私家园林作品集。精选从业数十年落地的别墅私园实景案例，每套项目实地拍摄，留存原图与精修成片两套素材。聚焦庭院造景美学，记录草木、游鱼、宠物与人在一方小院中自在共处的自然栖居故事。",
+  "domain": "bingsenyuanju.com",
+  "navigation": [
+    { "label": "首页", "path": "/" },
+    { "label": "作品", "path": "/projects" },
+    { "label": "关于", "path": "/about" },
+    { "label": "联系", "path": "/contact" }
+  ],
+  "social": {
+    "wechat": "炳森园居"
+  },
+  "footer": {
+    "copyright": "炳森园居",
+    "icp": "等待备案中"
+  }
+}
